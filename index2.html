@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Library Management</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f7fc;
+    }
+
+    header{
+      background:#2d3e50;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    nav{
+      background:#1f2a38;
+      padding:10px;
+      text-align:center;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-size:18px;
+    }
+
+    .hero{
+      height:300px;
+      background:linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+      url('https://images.unsplash.com/photo-1521587760476-6c12a4b040da?q=80&w=1200');
+      background-size:cover;
+      background-position:center;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      color:white;
+      text-align:center;
+      padding:20px;
+    }
+
+    .hero h1{
+      font-size:45px;
+      margin-bottom:10px;
+    }
+
+    .container{
+      padding:40px;
+    }
+
+    .book-form{
+      background:white;
+      padding:25px;
+      border-radius:10px;
+      box-shadow:0 0 10px rgba(0,0,0,0.1);
+      max-width:500px;
+      margin:auto;
+    }
+
+    .book-form input{
+      width:100%;
+      padding:12px;
+      margin:10px 0;
+      border:1px solid #ccc;
+      border-radius:5px;
+    }
+
+    .book-form button{
+      width:100%;
+      padding:12px;
+      background:#2d89ef;
+      border:none;
+      color:white;
+      font-size:18px;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    .book-form button:hover{
+      background:#1b5fbf;
+    }
+
+    .book-list{
+      margin-top:40px;
+    }
+
+    .book-card{
+      background:white;
+      padding:15px;
+      margin:15px 0;
+      border-left:5px solid #2d89ef;
+      box-shadow:0 0 8px rgba(0,0,0,0.1);
+    }
+
+    footer{
+      background:#1f2a38;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Library Management System</h1>
+    <p>Manage Books Easily</p>
+  </header>
+
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Books</a>
+    <a href="#">Issue Book</a>
+    <a href="#">Contact</a>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <h1>Welcome to Digital Library</h1>
+      <p>Issue and Manage Books Online</p>
+    </div>
+  </section>
+
+  <div class="container">
+
+    <div class="book-form">
+      <h2>Add Book</h2>
+
+      <input type="text" id="bookName" placeholder="Enter Book Name">
+      <input type="text" id="authorName" placeholder="Enter Author Name">
+
+      <button onclick="addBook()">Add Book</button>
+    </div>
+
+    <div class="book-list" id="bookList">
+      <!-- Books will appear here -->
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Library Management Project</p>
+  </footer>
+
+  <script>
+    function addBook() {
+
+      let book = document.getElementById("bookName").value;
+      let author = document.getElementById("authorName").value;
+
+      if(book === "" || author === ""){
+        alert("Please fill all fields");
+        return;
+      }
+
+      let bookList = document.getElementById("bookList");
+
+      let card = document.createElement("div");
+      card.classList.add("book-card");
+
+      card.innerHTML = 
+        <h3>${book}</h3>
+        <p><strong>Author:</strong> ${author}</p>
+      ;
+
+      bookList.appendChild(card);
+
+      document.getElementById("bookName").value = "";
+      document.getElementById("authorName").value = "";
+    }
+  </script>
+
+</body>
+</html>

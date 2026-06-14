@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OfficeCare</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+
+  <nav>
+
+    <div class="logo">OfficeCare</div>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#issues">Issues</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- HERO SECTION -->
+
+  <section class="hero" id="home">
+
+    <div class="hero-content">
+
+      <h1>Office Issue Management</h1>
+
+      <p>
+        Manage employee office issues easily.
+      </p>
+
+      <button class="btn"
+      onclick="showMessage()">
+      Get Started
+      </button>
+
+    </div>
+
+  </section>
+
+  <!-- SERVICES -->
+
+  <section id="services">
+
+    <h2 class="title">Office Services</h2>
+
+    <div class="card-container">
+
+      <div class="card">
+        <h3>Technical Support</h3>
+        <p>Internet, software and login issues.</p>
+      </div>
+
+      <div class="card">
+        <h3>HR Support</h3>
+        <p>Leave, salary and attendance help.</p>
+      </div>
+
+      <div class="card">
+        <h3>Workspace Problems</h3>
+        <p>Furniture, AC and electricity problems.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ISSUE FORM -->
+
+  <section id="issues">
+
+    <h2 class="title">Report Issue</h2>
+
+    <div class="form-box">
+
+      <input type="text"
+      id="employee"
+      placeholder="Employee Name">
+
+      <textarea
+      id="problem"
+      rows="5"
+      placeholder="Describe your issue"></textarea>
+
+      <button class="btn"
+      onclick="submitIssue()">
+      Submit Issue
+      </button>
+
+      <p id="issueMsg"></p>
+
+    </div>
+
+  </section>
+
+  <!-- CONTACT -->
+
+  <section id="contact">
+
+    <h2 class="title">Contact Us</h2>
+
+    <div class="form-box">
+
+      <input type="text"
+      placeholder="Your Name">
+
+      <input type="email"
+      placeholder="Your Email">
+
+      <textarea
+      rows="5"
+      placeholder="Your Message"></textarea>
+
+      <button class="btn"
+      onclick="contactMessage()">
+      Send Message
+      </button>
+
+      <p id="contactMsg"></p>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    <p>
+      © 2026 OfficeCare System
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
